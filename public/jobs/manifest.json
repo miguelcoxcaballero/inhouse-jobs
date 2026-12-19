@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:48:16.489Z",
-  "count": 3039,
+  "updatedAt": "2026-12-19T02:11:54.827Z",
+  "count": 3127,
   "shards": [
     {
       "id": "es",
       "url": "es.json",
-      "count": 6
+      "count": 5
     },
     {
       "id": "gb",
       "url": "gb.json",
-      "count": 187
+      "count": 211
     },
     {
       "id": "remote",
       "url": "remote.json",
-      "count": 870
+      "count": 894
     },
     {
       "id": "other",
       "url": "other.json",
-      "count": 1977
+      "count": 2018
     }
   ],
   "sources": [
@@ -38,7 +38,7 @@
     {
       "id": "remoteok",
       "status": "ok",
-      "count": 100
+      "count": 99
     },
     {
       "id": "jobicy",
@@ -53,7 +53,7 @@
     {
       "id": "public-ats",
       "status": "ok",
-      "count": 1468
+      "count": 1473
     }
   ]
 }
