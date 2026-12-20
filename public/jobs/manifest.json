@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:23:02.999Z",
-  "count": 3123,
+  "updatedAt": "2026-12-20T22:24:04.496Z",
+  "count": 3050,
   "shards": [
     {
       "id": "es",
@@ -11,17 +11,17 @@
     {
       "id": "gb",
       "url": "gb.json",
-      "count": 230
+      "count": 219
     },
     {
       "id": "remote",
       "url": "remote.json",
-      "count": 899
+      "count": 894
     },
     {
       "id": "other",
       "url": "other.json",
-      "count": 1990
+      "count": 1933
     }
   ],
   "sources": [
