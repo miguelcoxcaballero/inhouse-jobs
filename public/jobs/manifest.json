@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T18:57:54.799Z",
-  "count": 3133,
+  "updatedAt": "2026-12-22T01:26:06.970Z",
+  "count": 3095,
   "shards": [
     {
       "id": "es",
@@ -16,12 +16,12 @@
     {
       "id": "remote",
       "url": "remote.json",
-      "count": 900
+      "count": 902
     },
     {
       "id": "other",
       "url": "other.json",
-      "count": 1998
+      "count": 1959
     }
   ],
   "sources": [
@@ -53,7 +53,7 @@
     {
       "id": "public-ats",
       "status": "ok",
-      "count": 1478
+      "count": 1480
     }
   ]
 }
