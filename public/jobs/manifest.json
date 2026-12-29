@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:01:25.390Z",
+  "updatedAt": "2026-12-29T23:39:11.005Z",
   "count": 3086,
   "shards": [
     {
@@ -11,7 +11,7 @@
     {
       "id": "gb",
       "url": "gb.json",
-      "count": 260
+      "count": 255
     },
     {
       "id": "remote",
@@ -21,7 +21,7 @@
     {
       "id": "other",
       "url": "other.json",
-      "count": 1917
+      "count": 1922
     }
   ],
   "sources": [
@@ -33,7 +33,7 @@
     {
       "id": "arbeitnow",
       "status": "ok",
-      "count": 1468
+      "count": 1467
     },
     {
       "id": "remoteok",
